@@ -3,270 +3,540 @@
     "slug": "components",
     "label": "Components",
     "group": "Fundamentals",
-    "docUrl": "https://react.dev/learn/your-first-component"
+    "docUrl": "https://react.dev/learn/your-first-component",
+    "labels": {
+      "en": "Components",
+      "fr": "Composants",
+      "ru": "Компоненты",
+      "zh": "组件"
+    }
   },
   {
     "slug": "jsx",
     "label": "JSX",
     "group": "Fundamentals",
-    "docUrl": "https://react.dev/learn/writing-markup-with-jsx"
+    "docUrl": "https://react.dev/learn/writing-markup-with-jsx",
+    "labels": {
+      "en": "JSX",
+      "fr": "JSX",
+      "ru": "JSX",
+      "zh": "JSX"
+    }
   },
   {
     "slug": "props",
     "label": "Props",
     "group": "Fundamentals",
-    "docUrl": "https://react.dev/learn/passing-props-to-a-component"
+    "docUrl": "https://react.dev/learn/passing-props-to-a-component",
+    "labels": {
+      "en": "Props",
+      "fr": "Props",
+      "ru": "Пропсы",
+      "zh": "Props"
+    }
   },
   {
     "slug": "state",
     "label": "State",
     "group": "Fundamentals",
-    "docUrl": "https://react.dev/learn/state-a-components-memory"
+    "docUrl": "https://react.dev/learn/state-a-components-memory",
+    "labels": {
+      "en": "State",
+      "fr": "État",
+      "ru": "Состояние",
+      "zh": "状态"
+    }
   },
   {
     "slug": "events",
     "label": "Events",
     "group": "Fundamentals",
-    "docUrl": "https://react.dev/learn/responding-to-events"
+    "docUrl": "https://react.dev/learn/responding-to-events",
+    "labels": {
+      "en": "Events",
+      "fr": "Événements",
+      "ru": "События",
+      "zh": "事件"
+    }
   },
   {
     "slug": "conditional-rendering",
     "label": "Conditional Rendering",
     "group": "Fundamentals",
-    "docUrl": "https://react.dev/learn/conditional-rendering"
+    "docUrl": "https://react.dev/learn/conditional-rendering",
+    "labels": {
+      "en": "Conditional Rendering",
+      "fr": "Rendu conditionnel",
+      "ru": "Условный рендеринг",
+      "zh": "条件渲染"
+    }
   },
   {
     "slug": "lists-and-keys",
     "label": "Lists and Keys",
     "group": "Fundamentals",
-    "docUrl": "https://react.dev/learn/rendering-lists"
+    "docUrl": "https://react.dev/learn/rendering-lists",
+    "labels": {
+      "en": "Lists and Keys",
+      "fr": "Listes et clés",
+      "ru": "Списки и ключи",
+      "zh": "列表与键"
+    }
   },
   {
     "slug": "forms",
     "label": "Forms",
     "group": "Fundamentals",
-    "docUrl": "https://react.dev/reference/react-dom/components/input"
+    "docUrl": "https://react.dev/reference/react-dom/components/input",
+    "labels": {
+      "en": "Forms",
+      "fr": "Formulaires",
+      "ru": "Формы",
+      "zh": "表单"
+    }
   },
   {
     "slug": "composition",
     "label": "Composition",
     "group": "Fundamentals",
-    "docUrl": "https://react.dev/learn/passing-props-to-a-component"
+    "docUrl": "https://react.dev/learn/passing-props-to-a-component",
+    "labels": {
+      "en": "Composition",
+      "fr": "Composition",
+      "ru": "Композиция",
+      "zh": "组合"
+    }
   },
   {
     "slug": "fragments",
     "label": "Fragments",
     "group": "Fundamentals",
-    "docUrl": "https://react.dev/reference/react/Fragment"
+    "docUrl": "https://react.dev/reference/react/Fragment",
+    "labels": {
+      "en": "Fragments",
+      "fr": "Fragments",
+      "ru": "Фрагменты",
+      "zh": "片段"
+    }
   },
   {
     "slug": "children",
     "label": "Children",
     "group": "Fundamentals",
-    "docUrl": "https://react.dev/reference/react/Children"
+    "docUrl": "https://react.dev/reference/react/Children",
+    "labels": {
+      "en": "Children",
+      "fr": "Children",
+      "ru": "Дочерние элементы",
+      "zh": "子元素"
+    }
   },
   {
     "slug": "hooks",
     "label": "Hooks",
     "group": "Hooks",
-    "docUrl": "https://react.dev/reference/react/hooks"
+    "docUrl": "https://react.dev/reference/react/hooks",
+    "labels": {
+      "en": "Hooks",
+      "fr": "Hooks",
+      "ru": "Хуки",
+      "zh": "Hooks"
+    }
   },
   {
     "slug": "useState",
     "label": "useState",
     "group": "Hooks",
-    "docUrl": "https://react.dev/reference/react/useState"
+    "docUrl": "https://react.dev/reference/react/useState",
+    "labels": {
+      "en": "useState",
+      "fr": "useState",
+      "ru": "useState",
+      "zh": "useState"
+    }
   },
   {
     "slug": "useEffect",
     "label": "useEffect",
     "group": "Hooks",
-    "docUrl": "https://react.dev/reference/react/useEffect"
+    "docUrl": "https://react.dev/reference/react/useEffect",
+    "labels": {
+      "en": "useEffect",
+      "fr": "useEffect",
+      "ru": "useEffect",
+      "zh": "useEffect"
+    }
   },
   {
     "slug": "useRef",
     "label": "useRef",
     "group": "Hooks",
-    "docUrl": "https://react.dev/reference/react/useRef"
+    "docUrl": "https://react.dev/reference/react/useRef",
+    "labels": {
+      "en": "useRef",
+      "fr": "useRef",
+      "ru": "useRef",
+      "zh": "useRef"
+    }
   },
   {
     "slug": "useMemo",
     "label": "useMemo",
     "group": "Hooks",
-    "docUrl": "https://react.dev/reference/react/useMemo"
+    "docUrl": "https://react.dev/reference/react/useMemo",
+    "labels": {
+      "en": "useMemo",
+      "fr": "useMemo",
+      "ru": "useMemo",
+      "zh": "useMemo"
+    }
   },
   {
     "slug": "useCallback",
     "label": "useCallback",
     "group": "Hooks",
-    "docUrl": "https://react.dev/reference/react/useCallback"
+    "docUrl": "https://react.dev/reference/react/useCallback",
+    "labels": {
+      "en": "useCallback",
+      "fr": "useCallback",
+      "ru": "useCallback",
+      "zh": "useCallback"
+    }
   },
   {
     "slug": "useReducer",
     "label": "useReducer",
     "group": "Hooks",
-    "docUrl": "https://react.dev/reference/react/useReducer"
+    "docUrl": "https://react.dev/reference/react/useReducer",
+    "labels": {
+      "en": "useReducer",
+      "fr": "useReducer",
+      "ru": "useReducer",
+      "zh": "useReducer"
+    }
   },
   {
     "slug": "useContext",
     "label": "useContext",
     "group": "Hooks",
-    "docUrl": "https://react.dev/reference/react/useContext"
+    "docUrl": "https://react.dev/reference/react/useContext",
+    "labels": {
+      "en": "useContext",
+      "fr": "useContext",
+      "ru": "useContext",
+      "zh": "useContext"
+    }
   },
   {
     "slug": "custom-hooks",
     "label": "Custom Hooks",
     "group": "Hooks",
-    "docUrl": "https://react.dev/learn/reusing-logic-with-custom-hooks"
+    "docUrl": "https://react.dev/learn/reusing-logic-with-custom-hooks",
+    "labels": {
+      "en": "Custom Hooks",
+      "fr": "Hooks personnalisés",
+      "ru": "Пользовательские хуки",
+      "zh": "自定义 Hooks"
+    }
   },
   {
     "slug": "useId",
     "label": "useId",
     "group": "Hooks",
-    "docUrl": "https://react.dev/reference/react/useId"
+    "docUrl": "https://react.dev/reference/react/useId",
+    "labels": {
+      "en": "useId",
+      "fr": "useId",
+      "ru": "useId",
+      "zh": "useId"
+    }
   },
   {
     "slug": "useTransition",
     "label": "useTransition",
     "group": "Hooks",
-    "docUrl": "https://react.dev/reference/react/useTransition"
+    "docUrl": "https://react.dev/reference/react/useTransition",
+    "labels": {
+      "en": "useTransition",
+      "fr": "useTransition",
+      "ru": "useTransition",
+      "zh": "useTransition"
+    }
   },
   {
     "slug": "hooks-rules",
     "label": "Rules of Hooks",
     "group": "Hooks",
-    "docUrl": "https://react.dev/reference/rules/rules-of-hooks"
+    "docUrl": "https://react.dev/reference/rules/rules-of-hooks",
+    "labels": {
+      "en": "Rules of Hooks",
+      "fr": "Règles des Hooks",
+      "ru": "Правила хуков",
+      "zh": "Hooks 规则"
+    }
   },
   {
     "slug": "rendering",
     "label": "Rendering",
     "group": "Rendering",
-    "docUrl": "https://react.dev/learn/render-and-commit"
+    "docUrl": "https://react.dev/learn/render-and-commit",
+    "labels": {
+      "en": "Rendering",
+      "fr": "Rendu",
+      "ru": "Рендеринг",
+      "zh": "渲染"
+    }
   },
   {
     "slug": "reconciliation",
     "label": "Reconciliation",
     "group": "Rendering",
-    "docUrl": "https://react.dev/learn/preserving-and-resetting-state"
+    "docUrl": "https://react.dev/learn/preserving-and-resetting-state",
+    "labels": {
+      "en": "Reconciliation",
+      "fr": "Réconciliation",
+      "ru": "Реконсиляция",
+      "zh": "协调"
+    }
   },
   {
     "slug": "fiber",
     "label": "Fiber",
     "group": "Rendering",
-    "docUrl": "https://react.dev/learn"
+    "docUrl": "https://react.dev/learn",
+    "labels": {
+      "en": "Fiber",
+      "fr": "Fiber",
+      "ru": "Fiber",
+      "zh": "Fiber"
+    }
   },
   {
     "slug": "batching",
     "label": "Batching",
     "group": "Rendering",
-    "docUrl": "https://react.dev/learn/queueing-a-series-of-state-updates"
+    "docUrl": "https://react.dev/learn/queueing-a-series-of-state-updates",
+    "labels": {
+      "en": "Batching",
+      "fr": "Mise en lots",
+      "ru": "Пакетирование",
+      "zh": "批处理"
+    }
   },
   {
     "slug": "strict-mode",
     "label": "Strict Mode",
     "group": "Rendering",
-    "docUrl": "https://react.dev/reference/react/StrictMode"
+    "docUrl": "https://react.dev/reference/react/StrictMode",
+    "labels": {
+      "en": "Strict Mode",
+      "fr": "Mode strict",
+      "ru": "Строгий режим",
+      "zh": "严格模式"
+    }
   },
   {
     "slug": "portals",
     "label": "Portals",
     "group": "Rendering",
-    "docUrl": "https://react.dev/reference/react-dom/createPortal"
+    "docUrl": "https://react.dev/reference/react-dom/createPortal",
+    "labels": {
+      "en": "Portals",
+      "fr": "Portails",
+      "ru": "Порталы",
+      "zh": "传送门"
+    }
   },
   {
     "slug": "error-boundaries",
     "label": "Error Boundaries",
     "group": "Rendering",
-    "docUrl": "https://react.dev/reference/react/Component"
+    "docUrl": "https://react.dev/reference/react/Component",
+    "labels": {
+      "en": "Error Boundaries",
+      "fr": "Limites d'erreur",
+      "ru": "Границы ошибок",
+      "zh": "错误边界"
+    }
   },
   {
     "slug": "suspense",
     "label": "Suspense",
     "group": "Rendering",
-    "docUrl": "https://react.dev/reference/react/Suspense"
+    "docUrl": "https://react.dev/reference/react/Suspense",
+    "labels": {
+      "en": "Suspense",
+      "fr": "Suspense",
+      "ru": "Suspense",
+      "zh": "Suspense"
+    }
   },
   {
     "slug": "lazy-loading",
     "label": "Lazy Loading",
     "group": "Rendering",
-    "docUrl": "https://react.dev/reference/react/lazy"
+    "docUrl": "https://react.dev/reference/react/lazy",
+    "labels": {
+      "en": "Lazy Loading",
+      "fr": "Chargement différé",
+      "ru": "Ленивая загрузка",
+      "zh": "懒加载"
+    }
   },
   {
     "slug": "context",
     "label": "Context",
     "group": "Patterns",
-    "docUrl": "https://react.dev/learn/passing-data-deeply-with-context"
+    "docUrl": "https://react.dev/learn/passing-data-deeply-with-context",
+    "labels": {
+      "en": "Context",
+      "fr": "Contexte",
+      "ru": "Контекст",
+      "zh": "上下文"
+    }
   },
   {
     "slug": "refs",
     "label": "Refs",
     "group": "Patterns",
-    "docUrl": "https://react.dev/learn/referencing-values-with-refs"
+    "docUrl": "https://react.dev/learn/referencing-values-with-refs",
+    "labels": {
+      "en": "Refs",
+      "fr": "Refs",
+      "ru": "Рефы",
+      "zh": "引用"
+    }
   },
   {
     "slug": "lifting-state",
     "label": "Lifting State Up",
     "group": "Patterns",
-    "docUrl": "https://react.dev/learn/sharing-state-between-components"
+    "docUrl": "https://react.dev/learn/sharing-state-between-components",
+    "labels": {
+      "en": "Lifting State Up",
+      "fr": "Remontée de l'état",
+      "ru": "Поднятие состояния вверх",
+      "zh": "状态提升"
+    }
   },
   {
     "slug": "controlled-components",
     "label": "Controlled Components",
     "group": "Patterns",
-    "docUrl": "https://react.dev/reference/react-dom/components/input"
+    "docUrl": "https://react.dev/reference/react-dom/components/input",
+    "labels": {
+      "en": "Controlled Components",
+      "fr": "Composants contrôlés",
+      "ru": "Управляемые компоненты",
+      "zh": "受控组件"
+    }
   },
   {
     "slug": "immutable-updates",
     "label": "Immutable Updates",
     "group": "Patterns",
-    "docUrl": "https://react.dev/learn/updating-objects-in-state"
+    "docUrl": "https://react.dev/learn/updating-objects-in-state",
+    "labels": {
+      "en": "Immutable Updates",
+      "fr": "Mises à jour immuables",
+      "ru": "Неизменяемые обновления",
+      "zh": "不可变更新"
+    }
   },
   {
     "slug": "memoization",
     "label": "Memoization",
     "group": "Patterns",
-    "docUrl": "https://react.dev/reference/react/memo"
+    "docUrl": "https://react.dev/reference/react/memo",
+    "labels": {
+      "en": "Memoization",
+      "fr": "Mémoïsation",
+      "ru": "Мемоизация",
+      "zh": "记忆化"
+    }
   },
   {
     "slug": "server-components",
     "label": "Server Components",
     "group": "Patterns",
-    "docUrl": "https://react.dev/reference/rsc/server-components"
+    "docUrl": "https://react.dev/reference/rsc/server-components",
+    "labels": {
+      "en": "Server Components",
+      "fr": "Composants serveur",
+      "ru": "Серверные компоненты",
+      "zh": "服务器组件"
+    }
   },
   {
     "slug": "ssr",
     "label": "Server-Side Rendering",
     "group": "Patterns",
-    "docUrl": "https://react.dev/reference/react-dom/server"
+    "docUrl": "https://react.dev/reference/react-dom/server",
+    "labels": {
+      "en": "Server-Side Rendering",
+      "fr": "Rendu côté serveur",
+      "ru": "Рендеринг на стороне сервера",
+      "zh": "服务器端渲染"
+    }
   },
   {
     "slug": "hydration",
     "label": "Hydration",
     "group": "Patterns",
-    "docUrl": "https://react.dev/reference/react-dom/client/hydrateRoot"
+    "docUrl": "https://react.dev/reference/react-dom/client/hydrateRoot",
+    "labels": {
+      "en": "Hydration",
+      "fr": "Hydratation",
+      "ru": "Гидратация",
+      "zh": "水合"
+    }
   },
   {
     "slug": "vite",
     "label": "Vite",
     "group": "Tooling",
-    "docUrl": "https://react.dev/learn/start-a-new-react-project"
+    "docUrl": "https://react.dev/learn/start-a-new-react-project",
+    "labels": {
+      "en": "Vite",
+      "fr": "Vite",
+      "ru": "Vite",
+      "zh": "Vite"
+    }
   },
   {
     "slug": "devtools",
     "label": "React Developer Tools",
     "group": "Tooling",
-    "docUrl": "https://react.dev/learn/react-developer-tools"
+    "docUrl": "https://react.dev/learn/react-developer-tools",
+    "labels": {
+      "en": "React Developer Tools",
+      "fr": "React Developer Tools",
+      "ru": "Инструменты разработчика React",
+      "zh": "React Developer Tools"
+    }
   },
   {
     "slug": "testing",
     "label": "Testing",
     "group": "Tooling",
-    "docUrl": "https://react.dev/reference/react/act"
+    "docUrl": "https://react.dev/reference/react/act",
+    "labels": {
+      "en": "Testing",
+      "fr": "Tests",
+      "ru": "Тестирование",
+      "zh": "测试"
+    }
   },
   {
     "slug": "concurrent-react",
     "label": "Concurrent React",
     "group": "Tooling",
-    "docUrl": "https://react.dev/reference/react/startTransition"
+    "docUrl": "https://react.dev/reference/react/startTransition",
+    "labels": {
+      "en": "Concurrent React",
+      "fr": "React Concurrent",
+      "ru": "Concurrent React",
+      "zh": "Concurrent React"
+    }
   }
 ]
