@@ -1,17 +1,272 @@
 [
   {
-    "slug": "fundamentals",
-    "label": "Fundamentals",
-    "group": "Core"
+    "slug": "components",
+    "label": "Components",
+    "group": "Fundamentals",
+    "docUrl": "https://react.dev/learn/your-first-component"
   },
   {
-    "slug": "async",
-    "label": "Async Patterns",
-    "group": "Core"
+    "slug": "jsx",
+    "label": "JSX",
+    "group": "Fundamentals",
+    "docUrl": "https://react.dev/learn/writing-markup-with-jsx"
   },
   {
-    "slug": "tooling",
-    "label": "Tooling",
-    "group": "Ecosystem"
+    "slug": "props",
+    "label": "Props",
+    "group": "Fundamentals",
+    "docUrl": "https://react.dev/learn/passing-props-to-a-component"
+  },
+  {
+    "slug": "state",
+    "label": "State",
+    "group": "Fundamentals",
+    "docUrl": "https://react.dev/learn/state-a-components-memory"
+  },
+  {
+    "slug": "events",
+    "label": "Events",
+    "group": "Fundamentals",
+    "docUrl": "https://react.dev/learn/responding-to-events"
+  },
+  {
+    "slug": "conditional-rendering",
+    "label": "Conditional Rendering",
+    "group": "Fundamentals",
+    "docUrl": "https://react.dev/learn/conditional-rendering"
+  },
+  {
+    "slug": "lists-and-keys",
+    "label": "Lists and Keys",
+    "group": "Fundamentals",
+    "docUrl": "https://react.dev/learn/rendering-lists"
+  },
+  {
+    "slug": "forms",
+    "label": "Forms",
+    "group": "Fundamentals",
+    "docUrl": "https://react.dev/reference/react-dom/components/input"
+  },
+  {
+    "slug": "composition",
+    "label": "Composition",
+    "group": "Fundamentals",
+    "docUrl": "https://react.dev/learn/passing-props-to-a-component"
+  },
+  {
+    "slug": "fragments",
+    "label": "Fragments",
+    "group": "Fundamentals",
+    "docUrl": "https://react.dev/reference/react/Fragment"
+  },
+  {
+    "slug": "children",
+    "label": "Children",
+    "group": "Fundamentals",
+    "docUrl": "https://react.dev/reference/react/Children"
+  },
+  {
+    "slug": "hooks",
+    "label": "Hooks",
+    "group": "Hooks",
+    "docUrl": "https://react.dev/reference/react/hooks"
+  },
+  {
+    "slug": "useState",
+    "label": "useState",
+    "group": "Hooks",
+    "docUrl": "https://react.dev/reference/react/useState"
+  },
+  {
+    "slug": "useEffect",
+    "label": "useEffect",
+    "group": "Hooks",
+    "docUrl": "https://react.dev/reference/react/useEffect"
+  },
+  {
+    "slug": "useRef",
+    "label": "useRef",
+    "group": "Hooks",
+    "docUrl": "https://react.dev/reference/react/useRef"
+  },
+  {
+    "slug": "useMemo",
+    "label": "useMemo",
+    "group": "Hooks",
+    "docUrl": "https://react.dev/reference/react/useMemo"
+  },
+  {
+    "slug": "useCallback",
+    "label": "useCallback",
+    "group": "Hooks",
+    "docUrl": "https://react.dev/reference/react/useCallback"
+  },
+  {
+    "slug": "useReducer",
+    "label": "useReducer",
+    "group": "Hooks",
+    "docUrl": "https://react.dev/reference/react/useReducer"
+  },
+  {
+    "slug": "useContext",
+    "label": "useContext",
+    "group": "Hooks",
+    "docUrl": "https://react.dev/reference/react/useContext"
+  },
+  {
+    "slug": "custom-hooks",
+    "label": "Custom Hooks",
+    "group": "Hooks",
+    "docUrl": "https://react.dev/learn/reusing-logic-with-custom-hooks"
+  },
+  {
+    "slug": "useId",
+    "label": "useId",
+    "group": "Hooks",
+    "docUrl": "https://react.dev/reference/react/useId"
+  },
+  {
+    "slug": "useTransition",
+    "label": "useTransition",
+    "group": "Hooks",
+    "docUrl": "https://react.dev/reference/react/useTransition"
+  },
+  {
+    "slug": "hooks-rules",
+    "label": "Rules of Hooks",
+    "group": "Hooks",
+    "docUrl": "https://react.dev/reference/rules/rules-of-hooks"
+  },
+  {
+    "slug": "rendering",
+    "label": "Rendering",
+    "group": "Rendering",
+    "docUrl": "https://react.dev/learn/render-and-commit"
+  },
+  {
+    "slug": "reconciliation",
+    "label": "Reconciliation",
+    "group": "Rendering",
+    "docUrl": "https://react.dev/learn/preserving-and-resetting-state"
+  },
+  {
+    "slug": "fiber",
+    "label": "Fiber",
+    "group": "Rendering",
+    "docUrl": "https://react.dev/learn"
+  },
+  {
+    "slug": "batching",
+    "label": "Batching",
+    "group": "Rendering",
+    "docUrl": "https://react.dev/learn/queueing-a-series-of-state-updates"
+  },
+  {
+    "slug": "strict-mode",
+    "label": "Strict Mode",
+    "group": "Rendering",
+    "docUrl": "https://react.dev/reference/react/StrictMode"
+  },
+  {
+    "slug": "portals",
+    "label": "Portals",
+    "group": "Rendering",
+    "docUrl": "https://react.dev/reference/react-dom/createPortal"
+  },
+  {
+    "slug": "error-boundaries",
+    "label": "Error Boundaries",
+    "group": "Rendering",
+    "docUrl": "https://react.dev/reference/react/Component"
+  },
+  {
+    "slug": "suspense",
+    "label": "Suspense",
+    "group": "Rendering",
+    "docUrl": "https://react.dev/reference/react/Suspense"
+  },
+  {
+    "slug": "lazy-loading",
+    "label": "Lazy Loading",
+    "group": "Rendering",
+    "docUrl": "https://react.dev/reference/react/lazy"
+  },
+  {
+    "slug": "context",
+    "label": "Context",
+    "group": "Patterns",
+    "docUrl": "https://react.dev/learn/passing-data-deeply-with-context"
+  },
+  {
+    "slug": "refs",
+    "label": "Refs",
+    "group": "Patterns",
+    "docUrl": "https://react.dev/learn/referencing-values-with-refs"
+  },
+  {
+    "slug": "lifting-state",
+    "label": "Lifting State Up",
+    "group": "Patterns",
+    "docUrl": "https://react.dev/learn/sharing-state-between-components"
+  },
+  {
+    "slug": "controlled-components",
+    "label": "Controlled Components",
+    "group": "Patterns",
+    "docUrl": "https://react.dev/reference/react-dom/components/input"
+  },
+  {
+    "slug": "immutable-updates",
+    "label": "Immutable Updates",
+    "group": "Patterns",
+    "docUrl": "https://react.dev/learn/updating-objects-in-state"
+  },
+  {
+    "slug": "memoization",
+    "label": "Memoization",
+    "group": "Patterns",
+    "docUrl": "https://react.dev/reference/react/memo"
+  },
+  {
+    "slug": "server-components",
+    "label": "Server Components",
+    "group": "Patterns",
+    "docUrl": "https://react.dev/reference/rsc/server-components"
+  },
+  {
+    "slug": "ssr",
+    "label": "Server-Side Rendering",
+    "group": "Patterns",
+    "docUrl": "https://react.dev/reference/react-dom/server"
+  },
+  {
+    "slug": "hydration",
+    "label": "Hydration",
+    "group": "Patterns",
+    "docUrl": "https://react.dev/reference/react-dom/client/hydrateRoot"
+  },
+  {
+    "slug": "vite",
+    "label": "Vite",
+    "group": "Tooling",
+    "docUrl": "https://react.dev/learn/start-a-new-react-project"
+  },
+  {
+    "slug": "devtools",
+    "label": "React Developer Tools",
+    "group": "Tooling",
+    "docUrl": "https://react.dev/learn/react-developer-tools"
+  },
+  {
+    "slug": "testing",
+    "label": "Testing",
+    "group": "Tooling",
+    "docUrl": "https://react.dev/reference/react/act"
+  },
+  {
+    "slug": "concurrent-react",
+    "label": "Concurrent React",
+    "group": "Tooling",
+    "docUrl": "https://react.dev/reference/react/startTransition"
   }
 ]
