@@ -11,7 +11,7 @@ export const questions = [
       "存储 UI 状态的数据库表"
     ],
     "correctIndex": 0,
-    "explanation": "React 组件是可复用的 UI 单元，它接受输入，并返回描述屏幕上应显示内容的的元素。",
+    "explanation": "React 组件是可复用的 UI 单元，它接受输入，并返回描述屏幕上应显示内容的元素。",
     "docUrl": "https://react.dev/learn/your-first-component",
     "topics": [
       "components"
@@ -2758,7 +2758,7 @@ export const questions = [
       "0",
       "1",
       "2",
-      "Nothing"
+      "什么都不显示"
     ],
     "correctIndex": 1,
     "explanation": "这个自定义 Hook 拥有自己的状态槽。调用 inc 会将 n 从 0 增加到 1，因此按钮显示 1。",
@@ -4145,7 +4145,7 @@ export const questions = [
       "整个组件树"
     ],
     "correctIndex": 1,
-    "explanation": "自定义 Hook 可以调用其他 Hook 来复用逻辑的函数。调用该 Hook 的每个组件实例都会获得自己独立的状态和 ref。",
+    "explanation": "自定义 Hook 是可以调用其他 Hook 来复用逻辑的函数。每个调用该 Hook 的组件实例都会获得自己独立的状态和 ref。",
     "docUrl": "https://react.dev/learn/reusing-logic-with-custom-hooks",
     "topics": [
       "custom-hooks",

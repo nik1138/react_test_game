@@ -1045,7 +1045,7 @@ export const questions = [
     "type": "practical",
     "question": "Que rend <Panel><b>Hi</b></Panel> avec ce Panel ?\nfunction Panel({ children }) {\n  return <section>{children}</section>;\n}",
     "options": [
-      "Le texte littéral <b>Hi</b> dans un section",
+      "Le texte littéral <b>Hi</b> dans une section",
       "Uniquement Hi sans balisage",
       "<section><b>Hi</b></section>",
       "Une erreur"
@@ -1887,7 +1887,7 @@ export const questions = [
       "Il marque la mise à jour comme non urgente et expose un drapeau isPending"
     ],
     "correctIndex": 3,
-    "explanation": "startTransition de useTransition marque les mises à jour comme non urgentes afin que React puisse les interrompre au profit de la saisie utilisateur. isPending indique le temps que cette transition est encore en cours.",
+    "explanation": "startTransition de useTransition marque les mises à jour comme non urgentes afin que React puisse les interrompre au profit de la saisie utilisateur. isPending indique que cette transition est encore en cours.",
     "docUrl": "https://react.dev/reference/react/useTransition",
     "topics": [
       "useTransition",
@@ -4181,7 +4181,7 @@ export const questions = [
       "Ils sont livrés uniquement au document racine"
     ],
     "correctIndex": 0,
-    "explanation": "createPortal change la destination DOM mais garde l'enfant dans le même arbre React. Le bouillonnement d'événements et le contexte suivent donc la hiérarchie React.",
+    "explanation": "createPortal change la destination DOM mais garde l'enfant dans le même arbre React. La propagation des événements et le contexte suivent donc la hiérarchie React.",
     "docUrl": "https://react.dev/reference/react-dom/createPortal",
     "topics": [
       "portals",
@@ -4235,7 +4235,7 @@ export const questions = [
       "Il empêche l'envoi par défaut ou la navigation par défaut du navigateur"
     ],
     "correctIndex": 3,
-    "explanation": "preventDefault annule l'action par défaut du navigateur, telle qu'une navigation complète de page à l'envoi. stopPropagation est l'API pour arrêter le bouillonnement d'événements React.",
+    "explanation": "preventDefault annule l'action par défaut du navigateur, telle qu'une navigation complète de page à l'envoi. stopPropagation est l'API pour arrêter la propagation des événements React.",
     "docUrl": "https://react.dev/learn/responding-to-events",
     "topics": [
       "events",
@@ -5098,7 +5098,7 @@ export const questions = [
   {
     "id": 288,
     "type": "practical",
-    "question": "function App() {\n  return <p>hello</p>;\n}\nLorsque Vite build cette app pour la production, qu'est-ce qui est produit ?",
+    "question": "Lorsque Vite compile cette application pour la production, qu'est-ce qui est produit ?",
     "options": [
       "Uniquement une description JSON du composant",
       "Une seule charge utile de composant serveur",
